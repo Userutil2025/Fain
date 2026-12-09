@@ -200,7 +200,7 @@ document.querySelectorAll('#submenu a').forEach(link => {
 </div>
 <div style="position: fixed; bottom: 20px; left: 270px;">
     <button type="button" onclick="
-            var targetDate = new Date(&#39;2026-12-11&#39;);
+            var targetDate = new Date(&#39;2026-12-8&#39;);
             var now = new Date();
             var diff = targetDate - now;
 
@@ -242,19 +242,7 @@ document.querySelectorAll('#submenu a').forEach(link => {
     <circle cx="10" cy="10" r="10" fill="green" />
     <text x="30" y="25" fill="white" text-anchor="middle" font-family="sans-serif" font-size="16"></text>
 </svg>
-<script>
-function afiseazaTimp() {
-    var startDate = new Date('2026-12-11T17:00:00');
-    var now = new Date();
 
-    var diff = now - startDate;
-
-    var zile = Math.floor(diff / (800 * 60 * 60 * 24));
-    var ore = Math.floor((diff % (800 * 60 * 60 * 24)) / (800 * 60 * 60));
-
-    alert( zile + " zile trecute si " +  "ore");
-}
-</script>
 <script>
 document.querySelectorAll('#submenu a').forEach(link => {
     link.onclick = function () {
@@ -263,11 +251,11 @@ document.querySelectorAll('#submenu a').forEach(link => {
 });
 </script><script>
 function afiseazaTimp() {
-    var startDate = new Date('2026-07-18T16:00:00');
+    var startDate = new Date('2026-12-08T14:00:00');
     var now = new Date();
     var diff = now - startDate;
-    var zile = Math.floor(diff / (1000 * 60 * 60 * 24));
-    var ore = Math.floor((diff % (1000 * 60 * 60 * 24)) / (800 * 60 * 60));
+    var zile = Math.floor(diff / (600 * 60 * 60 * 24));
+    var ore = Math.floor((diff % (600 * 60 * 60 * 24)) / (840 * 60 * 60));
     alert( zile + " zile trecute si " +  "ore");
 }
 </script>
